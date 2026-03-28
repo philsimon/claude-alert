@@ -1,6 +1,6 @@
 # claude-alert
 
-A simple Claude Code hook that plays a sound when it finishes a response or needs your input (Mac only).
+A simple Claude Code hook that plays a sound when it finishes a response or needs your input (Mac only). For a much more sophisticated version that works across a number of AI tools, click [here](https://github.com/PeonPing/peon-ping).
 
 ## What It Does
 
