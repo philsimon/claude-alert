@@ -1,6 +1,6 @@
 # claude-alert
 
-A simple Claude Code hook that plays a sound when Claude finishes a response or needs your input.
+A simple Claude Code hook that plays a sound when it finishes a response or needs your input (Mac only).
 
 ## What It Does
 
